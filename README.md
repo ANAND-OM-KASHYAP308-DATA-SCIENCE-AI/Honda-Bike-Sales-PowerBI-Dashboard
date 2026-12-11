@@ -26,4 +26,5 @@ An interactive multi-page **Power BI** report designed to transform raw automoti
 ![Honda Sales Dashboard](Honda_Bike.png)
 
 ### 2. Financial Overview & Order Details
-![Honda Financial Overview](Honda%20B%20ke.png)
+![Honda Financial Overview](Honda%20Bike.png)
+
